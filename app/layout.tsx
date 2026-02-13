@@ -19,6 +19,9 @@ const lora = Lora({
 export const metadata: Metadata = {
   title: "Batuhan & Sude",
   description: "Seninle geçen zaman. Anılar, zaman çizgisi ve notlar.",
+  icons: {
+    icon: "/hearth.png",
+  },
 };
 
 export default function RootLayout({
